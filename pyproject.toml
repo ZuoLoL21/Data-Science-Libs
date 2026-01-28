@@ -1,0 +1,14 @@
+[project]
+name = "ds_libs"
+version = "0.1.0"
+description = "A data science library created and maintained by me for my personal projects"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "setuptools>=80.10.2",
+    "tensorflow>=2.20.0",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
